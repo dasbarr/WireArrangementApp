@@ -1,0 +1,113 @@
+﻿<!--*******************************************************************************
+Wire Arrangement App - app for the calculation of a wire arrangement within a cable
+
+Copyright (c) 2025 Vitaly Shinkarenko
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see<http://www.gnu.org/licenses/> .
+*******************************************************************************-->
+    
+<Window x:Class="WireArrangementApp.Views.Windows.AppSettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WireArrangementApp.Views.Windows"
+        xmlns:loc="clr-namespace:WireArrangementApp.Resources.Localization"
+        xmlns:converters="clr-namespace:WireArrangementApp.Converters"
+        xmlns:settingsModels="clr-namespace:WireArrangementApp.Models.Settings"
+        xmlns:xctk="http://schemas.xceed.com/wpf/xaml/toolkit"
+        WindowStyle="ToolWindow"
+        WindowStartupLocation="CenterOwner"
+        KeyboardNavigation.TabNavigation="None"
+        Title="{x:Static loc:Localization.SettingsWindowTitle}" Height="175" Width="376"
+        mc:Ignorable="d"
+        d:DataContext="{d:DesignInstance Type=settingsModels:AppSettings, IsDesignTimeCreatable=False}">
+    <Window.Resources>
+        <!-- Converters -->
+        <converters:CompareConverter x:Key="CompareConverter"/>
+        <converters:EnumValueToDisplayNameConverter x:Key="EnumValueToDisplayNameConverter"/>
+        
+        <!-- Styles -->
+        <Style x:Key="radioButtonStyle"
+               TargetType="RadioButton">
+            <Setter Property="VerticalContentAlignment"
+                    Value="Center"/>
+            <Setter Property="Margin"
+                    Value="0,1,5,0"/>
+        </Style>
+    </Window.Resources>
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="5"/>
+            <ColumnDefinition Width="1*"/>
+        </Grid.ColumnDefinitions>
+        
+        <!-- Measurement unit -->
+        <Label Grid.Row="0"
+               Grid.Column="0"
+               Content="{x:Static loc:Localization.SettingsWindowMeasurementUnit}"/>
+        <StackPanel Grid.Row="0"
+                    Grid.Column="2"
+                    Orientation="Horizontal">
+            <RadioButton Style="{StaticResource radioButtonStyle}"
+                         IsChecked="{Binding MeasurementUnit, Converter={StaticResource CompareConverter}, ConverterParameter={x:Static settingsModels:MeasurementUnit.Mm}}"
+                         Content="{Binding Source={x:Static settingsModels:MeasurementUnit.Mm}, Converter={StaticResource EnumValueToDisplayNameConverter}}"/>
+        </StackPanel>
+        
+        <!-- Number of decimal places -->
+        <Label Grid.Row="1"
+               Grid.Column="0"
+               Content="{x:Static loc:Localization.SettingsWindowNumOutputDecimalPlaces}"/>
+        <xctk:IntegerUpDown Grid.Row="1"
+                            Grid.Column="2"
+                            Width="126"
+                            HorizontalAlignment="Left"
+                            Value="{Binding NumOutputDecimalPlaces}"
+                            Increment="1"
+                            Minimum="0"
+                            Maximum="10"/>
+        
+        <!-- Cable property in output -->
+        <Label Grid.Row="2"
+               Grid.Column="0"
+               Content="{x:Static loc:Localization.SettingsWindowOutputCableProperty}"/>
+        <StackPanel Grid.Row="2"
+                    Grid.Column="2"
+                    Orientation="Horizontal">
+            <RadioButton Style="{StaticResource radioButtonStyle}"
+                         IsChecked="{Binding OutputCableProperty, Converter={StaticResource CompareConverter}, ConverterParameter={x:Static settingsModels:EntityProperty.Diameter}}"
+                         Content="{x:Static loc:Localization.CommonDiameter}"/>
+            <RadioButton Style="{StaticResource radioButtonStyle}"
+                         IsChecked="{Binding OutputCableProperty, Converter={StaticResource CompareConverter}, ConverterParameter={x:Static settingsModels:EntityProperty.Radius}}"
+                         Content="{x:Static loc:Localization.CommonRadius}"/>
+        </StackPanel>
+        
+        <!-- OK button -->
+        <Button Grid.Row="3"
+                Grid.Column="0"
+                Grid.ColumnSpan="3"
+                Width="100"
+                Height="26"
+                Margin="0,10,0,0"
+                Content="{x:Static loc:Localization.CommonOk}"
+                Click="OkButtonClick"/>
+    </Grid>
+</Window>

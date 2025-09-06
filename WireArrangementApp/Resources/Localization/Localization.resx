@@ -1,0 +1,294 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CableVisualizationHeader" xml:space="preserve">
+    <value>Cable Visualization</value>
+  </data>
+  <data name="CalculationCalculateButton" xml:space="preserve">
+    <value>Calculate Wire Arrangement</value>
+  </data>
+  <data name="CalculationHeader" xml:space="preserve">
+    <value>Calculation</value>
+  </data>
+  <data name="CalculationSolverLabel" xml:space="preserve">
+    <value>Solver:</value>
+  </data>
+  <data name="CommonDiameter" xml:space="preserve">
+    <value>Diameter</value>
+  </data>
+  <data name="CommonIndex" xml:space="preserve">
+    <value>Index</value>
+  </data>
+  <data name="CommonRadius" xml:space="preserve">
+    <value>Radius</value>
+  </data>
+  <data name="CommonWires" xml:space="preserve">
+    <value>Wires:</value>
+  </data>
+  <data name="ErrorLoadingInputData" xml:space="preserve">
+    <value>Input data can't be loaded</value>
+  </data>
+  <data name="ErrorNoOutputData" xml:space="preserve">
+    <value>Output data doesn't exist</value>
+  </data>
+  <data name="ErrorSavingOutputData" xml:space="preserve">
+    <value>Output data can't be saved</value>
+  </data>
+  <data name="ErrorInputReadingWireRadius" xml:space="preserve">
+    <value>Error reading input file: value at line {0} is not a valid wire radius value</value>
+  </data>
+  <data name="InputHeader" xml:space="preserve">
+    <value>Input Data</value>
+  </data>
+  <data name="InputLoadingFinished" xml:space="preserve">
+    <value>Input data loaded successfully</value>
+  </data>
+  <data name="InputSelectButton" xml:space="preserve">
+    <value>Select...</value>
+  </data>
+  <data name="InputStartLoading" xml:space="preserve">
+    <value>Started loading input data...</value>
+  </data>
+  <data name="LogClearLogButton" xml:space="preserve">
+    <value>Clear Log</value>
+  </data>
+  <data name="LogErrorPrefix" xml:space="preserve">
+    <value>Error: </value>
+  </data>
+  <data name="LogHeader" xml:space="preserve">
+    <value>Log</value>
+  </data>
+  <data name="LogWarningPrefix" xml:space="preserve">
+    <value>Warning: </value>
+  </data>
+  <data name="MenuExit" xml:space="preserve">
+    <value>_Exit</value>
+  </data>
+  <data name="MenuFile" xml:space="preserve">
+    <value>_File</value>
+  </data>
+  <data name="MenuOpenInput" xml:space="preserve">
+    <value>Open _Input File</value>
+  </data>
+  <data name="MenuSaveOutput" xml:space="preserve">
+    <value>Save _Output to File</value>
+  </data>
+  <data name="MenuSettings" xml:space="preserve">
+    <value>_Settings</value>
+  </data>
+  <data name="OutputCableCenter" xml:space="preserve">
+    <value>Cable Center (x, y)</value>
+  </data>
+  <data name="OutputCableDiameter" xml:space="preserve">
+    <value>Cable Diameter</value>
+  </data>
+  <data name="OutputCableRadius" xml:space="preserve">
+    <value>Cable Radius</value>
+  </data>
+  <data name="OutputCenterX" xml:space="preserve">
+    <value>Center x</value>
+  </data>
+  <data name="OutputCenterY" xml:space="preserve">
+    <value>Center y</value>
+  </data>
+  <data name="OutputHeader" xml:space="preserve">
+    <value>Output Data</value>
+  </data>
+  <data name="OutputSaveButton" xml:space="preserve">
+    <value>Save to File...</value>
+  </data>
+  <data name="OutputSavingFinished" xml:space="preserve">
+    <value>Output data saved successfully</value>
+  </data>
+  <data name="OutputStartSaving" xml:space="preserve">
+    <value>Start saving output data...</value>
+  </data>
+  <data name="ErrorNoInputFile" xml:space="preserve">
+    <value>Input data file doesn't exist</value>
+  </data>
+  <data name="ErrorInputNoWires" xml:space="preserve">
+    <value>Input file contains no wires</value>
+  </data>
+  <data name="ErrorInputNonPositiveWireRadius" xml:space="preserve">
+    <value>Error in input data: wire with index {0} has non-positive radius</value>
+  </data>
+  <data name="ErrorCalculationNoSolver" xml:space="preserve">
+    <value>No solver selected</value>
+  </data>
+  <data name="ErrorCalculationNoInputData" xml:space="preserve">
+    <value>No input data for calculation</value>
+  </data>
+  <data name="ErrorCalculationWireArrangement" xml:space="preserve">
+    <value>Error during wire arrangement calculation</value>
+  </data>
+  <data name="CalculationStarted" xml:space="preserve">
+    <value>Started wire arrangement calculation...</value>
+  </data>
+  <data name="CalculationFinished" xml:space="preserve">
+    <value>Wire arrangement calculation finished successfully</value>
+  </data>
+  <data name="SettingsWindowTitle" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="SettingsWindowMeasurementUnit" xml:space="preserve">
+    <value>Measurement Unit:</value>
+  </data>
+  <data name="SettingsWindowNumOutputDecimalPlaces" xml:space="preserve">
+    <value>Number of Decimal Places in Output:</value>
+  </data>
+  <data name="SettingsWindowOutputCableProperty" xml:space="preserve">
+    <value>Cable Property in Output:</value>
+  </data>
+  <data name="CommonOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="SolverNearCenterFastDesc" xml:space="preserve">
+    <value>Near Center Fast</value>
+  </data>
+  <data name="SolverNearCenterFastTooltip" xml:space="preserve">
+    <value>Tries to place wires near the  instantaneous center of the resulting cable. Places new wires only near the pairs of touching wires, which is fast, but can lead to suboptimal placement</value>
+  </data>
+  <data name="SolverNearCenterDenseDesc" xml:space="preserve">
+    <value>Near Center Dense</value>
+  </data>
+  <data name="SolverNearCenterDenseTooltip" xml:space="preserve">
+    <value>Tries to place wires near the  instantaneous center of the resulting cable. Checks each pair of already placed wires if it's possible to place a new wire near them, which is slower than the fast version, but can potentially find a denser solution</value>
+  </data>
+  <data name="MenuCalculateWireArrangement" xml:space="preserve">
+    <value>_Calculate Wire Arrangement</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>Wire Arrangement App</value>
+  </data>
+  <data name="BusyIndicatorProcessing" xml:space="preserve">
+    <value>Processing...</value>
+  </data>
+  <data name="MenuAbout" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="MenuAboutApp" xml:space="preserve">
+    <value>_About App</value>
+  </data>
+  <data name="AboutWindowTitle" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="AboutWindowAppVersionLabel" xml:space="preserve">
+    <value>Version:</value>
+  </data>
+</root>
